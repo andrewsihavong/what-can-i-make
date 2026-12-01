@@ -1,34 +1,448 @@
 [
   {
     "name": "Grilled Cheese",
-    "ingredients": ["bread", "cheese", "butter"]
+    "ingredients": ["bread", "cheese", "butter"],
+    "instructions": [
+      "Butter the bread.",
+      "Put cheese between the bread slices.",
+      "Cook in a pan until golden and the cheese melts."
+    ]
+  },
+  {
+    "name": "Peanut Butter Toast",
+    "ingredients": ["bread", "peanut butter"],
+    "instructions": ["Toast the bread.", "Spread peanut butter on top."]
+  },
+  {
+    "name": "Scrambled Eggs",
+    "ingredients": ["eggs", "butter", "milk"],
+    "instructions": [
+      "Whisk the eggs with milk.",
+      "Melt butter in a pan.",
+      "Cook the eggs while stirring until done."
+    ]
+  },
+  {
+    "name": "Cheese Omelet",
+    "ingredients": ["eggs", "cheese", "butter"],
+    "instructions": [
+      "Beat the eggs.",
+      "Cook the eggs in a buttered pan.",
+      "Add cheese and fold the omelet."
+    ]
+  },
+  {
+    "name": "French Toast",
+    "ingredients": ["bread", "eggs", "milk", "butter"],
+    "instructions": [
+      "Mix the eggs and milk.",
+      "Dip the bread into the mixture.",
+      "Cook in butter until golden on both sides."
+    ]
+  },
+  {
+    "name": "Chicken and Rice",
+    "ingredients": ["chicken", "rice", "chicken broth"],
+    "instructions": [
+      "Cook the chicken.",
+      "Cook the rice in chicken broth.",
+      "Serve the chicken with the rice."
+    ]
+  },
+  {
+    "name": "Chicken Quesadilla",
+    "ingredients": ["chicken", "tortilla", "cheese"],
+    "instructions": [
+      "Put chicken and cheese on a tortilla.",
+      "Fold the tortilla.",
+      "Cook in a pan until the cheese melts."
+    ]
+  },
+  {
+    "name": "Cheese Quesadilla",
+    "ingredients": ["tortilla", "cheese", "butter"],
+    "instructions": [
+      "Put cheese on the tortilla.",
+      "Fold it in half.",
+      "Cook with butter until golden."
+    ]
+  },
+  {
+    "name": "Chicken Tacos",
+    "ingredients": ["chicken", "tortilla", "cheese", "lettuce"],
+    "instructions": [
+      "Cook and cut the chicken.",
+      "Warm the tortillas.",
+      "Add chicken, cheese, and lettuce."
+    ]
+  },
+  {
+    "name": "Beef Tacos",
+    "ingredients": ["ground beef", "tortilla", "cheese", "lettuce"],
+    "instructions": [
+      "Brown the ground beef.",
+      "Warm the tortillas.",
+      "Add beef, cheese, and lettuce."
+    ]
+  },
+  {
+    "name": "Beef and Rice Bowl",
+    "ingredients": ["ground beef", "rice", "onion"],
+    "instructions": [
+      "Cook the rice.",
+      "Brown the beef with onion.",
+      "Serve the beef over the rice."
+    ]
+  },
+  {
+    "name": "Chicken Stir Fry",
+    "ingredients": ["chicken", "rice", "broccoli", "soy sauce"],
+    "instructions": [
+      "Cook the rice.",
+      "Cook the chicken and broccoli.",
+      "Add soy sauce and serve over rice."
+    ]
+  },
+  {
+    "name": "Vegetable Stir Fry",
+    "ingredients": ["rice", "broccoli", "carrot", "soy sauce"],
+    "instructions": [
+      "Cook the rice.",
+      "Cook the broccoli and carrots.",
+      "Add soy sauce and serve with rice."
+    ]
+  },
+  {
+    "name": "Fried Rice",
+    "ingredients": ["rice", "eggs", "soy sauce"],
+    "instructions": [
+      "Scramble the eggs.",
+      "Add cooked rice.",
+      "Add soy sauce and stir until hot."
+    ]
+  },
+  {
+    "name": "Chicken Fried Rice",
+    "ingredients": ["chicken", "rice", "eggs", "soy sauce"],
+    "instructions": [
+      "Cook the chicken and eggs.",
+      "Add cooked rice.",
+      "Add soy sauce and stir together."
+    ]
+  },
+  {
+    "name": "Spaghetti",
+    "ingredients": ["pasta", "tomato sauce"],
+    "instructions": [
+      "Boil the pasta.",
+      "Heat the tomato sauce.",
+      "Drain the pasta and add the sauce."
+    ]
+  },
+  {
+    "name": "Meat Sauce Pasta",
+    "ingredients": ["pasta", "tomato sauce", "ground beef"],
+    "instructions": [
+      "Cook the pasta.",
+      "Brown the ground beef.",
+      "Add tomato sauce and serve over pasta."
+    ]
+  },
+  {
+    "name": "Chicken Alfredo",
+    "ingredients": ["chicken", "pasta", "alfredo sauce"],
+    "instructions": [
+      "Cook the pasta.",
+      "Cook and cut the chicken.",
+      "Mix pasta with Alfredo sauce and add chicken."
+    ]
+  },
+  {
+    "name": "Mac and Cheese",
+    "ingredients": ["pasta", "cheese", "milk", "butter"],
+    "instructions": [
+      "Cook the pasta.",
+      "Melt cheese with milk and butter.",
+      "Mix the cheese sauce with the pasta."
+    ]
+  },
+  {
+    "name": "Garlic Butter Pasta",
+    "ingredients": ["pasta", "butter", "garlic"],
+    "instructions": [
+      "Cook the pasta.",
+      "Melt butter with garlic.",
+      "Mix the pasta with the garlic butter."
+    ]
+  },
+  {
+    "name": "Baked Potato",
+    "ingredients": ["potato", "butter"],
+    "instructions": [
+      "Bake the potato until soft.",
+      "Cut it open.",
+      "Add butter."
+    ]
+  },
+  {
+    "name": "Loaded Baked Potato",
+    "ingredients": ["potato", "cheese", "butter", "bacon"],
+    "instructions": [
+      "Bake the potato.",
+      "Cut it open and add butter.",
+      "Top with cheese and cooked bacon."
+    ]
+  },
+  {
+    "name": "Mashed Potatoes",
+    "ingredients": ["potato", "milk", "butter"],
+    "instructions": [
+      "Boil the potatoes until soft.",
+      "Drain and mash them.",
+      "Mix in milk and butter."
+    ]
+  },
+  {
+    "name": "Chicken Noodle Soup",
+    "ingredients": ["chicken", "noodles", "carrot", "celery", "chicken broth"],
+    "instructions": [
+      "Cook the chicken in broth.",
+      "Add carrot and celery.",
+      "Add noodles and cook until tender."
+    ]
+  },
+  {
+    "name": "Tomato Soup",
+    "ingredients": ["tomato sauce", "milk", "butter"],
+    "instructions": [
+      "Heat the tomato sauce.",
+      "Add milk and butter.",
+      "Stir until hot."
+    ]
+  },
+  {
+    "name": "Beef Chili",
+    "ingredients": ["ground beef", "beans", "tomato sauce", "onion"],
+    "instructions": [
+      "Brown the beef and onion.",
+      "Add beans and tomato sauce.",
+      "Simmer until hot."
+    ]
+  },
+  {
+    "name": "Bean and Rice Bowl",
+    "ingredients": ["beans", "rice", "cheese"],
+    "instructions": [
+      "Cook the rice.",
+      "Heat the beans.",
+      "Serve beans over rice and add cheese."
+    ]
+  },
+  {
+    "name": "Breakfast Burrito",
+    "ingredients": ["eggs", "tortilla", "cheese", "bacon"],
+    "instructions": [
+      "Cook the eggs and bacon.",
+      "Put them on a tortilla with cheese.",
+      "Roll the tortilla."
+    ]
+  },
+  {
+    "name": "Chicken Sandwich",
+    "ingredients": ["chicken", "bread", "lettuce", "cheese"],
+    "instructions": [
+      "Cook the chicken.",
+      "Put it on bread.",
+      "Add lettuce and cheese."
+    ]
+  },
+  {
+    "name": "BLT Sandwich",
+    "ingredients": ["bread", "bacon", "lettuce", "tomato"],
+    "instructions": [
+      "Cook the bacon.",
+      "Put bacon, lettuce, and tomato on bread.",
+      "Close the sandwich."
+    ]
+  },
+  {
+    "name": "Tuna Sandwich",
+    "ingredients": ["bread", "tuna", "mayonnaise"],
+    "instructions": [
+      "Mix tuna with mayonnaise.",
+      "Put the mixture on bread.",
+      "Close the sandwich."
+    ]
+  },
+  {
+    "name": "Egg Salad Sandwich",
+    "ingredients": ["bread", "eggs", "mayonnaise"],
+    "instructions": [
+      "Boil and chop the eggs.",
+      "Mix with mayonnaise.",
+      "Put the egg salad on bread."
+    ]
   },
   {
     "name": "Ham and Cheese Sandwich",
-    "ingredients": ["bread", "ham", "cheese", "mayo"]
+    "ingredients": ["bread", "ham", "cheese"],
+    "instructions": [
+      "Put ham and cheese on bread.",
+      "Close the sandwich.",
+      "Serve cold or toast it."
+    ]
   },
   {
-    "name": "Turkey and Cheese Sandwich",
-    "ingredients": ["bread", "turkey", "cheese", "mayo"]
+    "name": "Bean Burrito",
+    "ingredients": ["beans", "tortilla", "cheese", "rice"],
+    "instructions": [
+      "Heat the beans and rice.",
+      "Put them on a tortilla with cheese.",
+      "Roll into a burrito."
+    ]
   },
   {
-    "name": "Ham and Turkey Sandwich",
-    "ingredients": ["bread", "ham","turkey", "mayo"]
+    "name": "Chicken Burrito Bowl",
+    "ingredients": ["chicken", "rice", "beans", "cheese"],
+    "instructions": [
+      "Cook the chicken and rice.",
+      "Heat the beans.",
+      "Put everything in a bowl and add cheese."
+    ]
   },
   {
-    "name": "Ham Sandwich",
-    "ingredients": ["bread", "ham","mayo"]
+    "name": "Beef Quesadilla",
+    "ingredients": ["ground beef", "tortilla", "cheese"],
+    "instructions": [
+      "Brown the ground beef.",
+      "Add beef and cheese to a tortilla.",
+      "Fold and cook until golden."
+    ]
   },
   {
-    "name": "Turkey Sandwich",
-    "ingredients": ["bread", "turkey","mayo"]
+    "name": "Chicken Nachos",
+    "ingredients": ["chicken", "tortilla chips", "cheese"],
+    "instructions": [
+      "Put chips on a baking sheet.",
+      "Add chicken and cheese.",
+      "Bake until the cheese melts."
+    ]
   },
   {
-    "name": "Peanut Butter and Jelly Sandwich",
-    "ingredients": ["bread", "peanut butter","jelly"]
+    "name": "Beef Nachos",
+    "ingredients": ["ground beef", "tortilla chips", "cheese"],
+    "instructions": [
+      "Brown the beef.",
+      "Add beef and cheese over tortilla chips.",
+      "Bake until the cheese melts."
+    ]
   },
   {
-    "name": "Peanut Butter and Marshmallow Sandwich",
-    "ingredients": ["bread", "peanut butter", "marshmallow fluff"]
+    "name": "Chicken Salad",
+    "ingredients": ["chicken", "lettuce", "tomato", "cucumber"],
+    "instructions": [
+      "Cook and slice the chicken.",
+      "Chop the vegetables.",
+      "Mix everything together."
+    ]
+  },
+  {
+    "name": "Garden Salad",
+    "ingredients": ["lettuce", "tomato", "cucumber", "carrot"],
+    "instructions": [
+      "Wash the vegetables.",
+      "Chop them into pieces.",
+      "Mix everything in a bowl."
+    ]
+  },
+  {
+    "name": "Chicken Teriyaki Rice",
+    "ingredients": ["chicken", "rice", "teriyaki sauce"],
+    "instructions": [
+      "Cook the rice.",
+      "Cook the chicken.",
+      "Add teriyaki sauce and serve over rice."
+    ]
+  },
+  {
+    "name": "Broccoli Cheese Rice",
+    "ingredients": ["rice", "broccoli", "cheese"],
+    "instructions": [
+      "Cook the rice and broccoli.",
+      "Mix them together.",
+      "Add cheese and stir until melted."
+    ]
+  },
+  {
+    "name": "Sausage and Rice",
+    "ingredients": ["sausage", "rice", "onion"],
+    "instructions": [
+      "Cook the rice.",
+      "Cook the sausage and onion.",
+      "Serve over the rice."
+    ]
+  },
+  {
+    "name": "Chicken Fajitas",
+    "ingredients": ["chicken", "bell pepper", "onion", "tortilla"],
+    "instructions": [
+      "Cook the chicken, pepper, and onion.",
+      "Warm the tortillas.",
+      "Fill the tortillas with the mixture."
+    ]
+  },
+  {
+    "name": "Bacon and Eggs",
+    "ingredients": ["bacon", "eggs"],
+    "instructions": [
+      "Cook the bacon.",
+      "Cook the eggs.",
+      "Serve them together."
+    ]
+  },
+  {
+    "name": "Pancakes",
+    "ingredients": ["flour", "milk", "eggs", "butter"],
+    "instructions": [
+      "Mix flour, milk, and eggs.",
+      "Melt butter in a pan.",
+      "Cook the pancakes until golden on both sides."
+    ]
+  },
+  {
+    "name": "Oatmeal",
+    "ingredients": ["oats", "milk"],
+    "instructions": [
+      "Add oats and milk to a pot.",
+      "Cook while stirring.",
+      "Serve when thick."
+    ]
+  },
+  {
+    "name": "Fruit Smoothie",
+    "ingredients": ["banana", "berries", "milk"],
+    "instructions": [
+      "Put everything in a blender.",
+      "Blend until smooth.",
+      "Pour into a glass."
+    ]
+  },
+  {
+    "name": "Chicken Ramen",
+    "ingredients": ["ramen noodles", "chicken", "chicken broth"],
+    "instructions": [
+      "Cook the chicken in broth.",
+      "Add the ramen noodles.",
+      "Cook until the noodles are tender."
+    ]
+  },
+  {
+    "name": "BBQ Chicken",
+    "ingredients": ["chicken", "bbq sauce"],
+    "instructions": [
+      "Cook the chicken.",
+      "Add BBQ sauce.",
+      "Cook a little longer until the sauce is hot."
+    ]
   }
 ]
