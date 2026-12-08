@@ -14,16 +14,7 @@ def clean_input(ingredients):
     return clean_ingredients
 
 
-# lets the user pick a cuisine
-def choose_cuisine():
-    print("Choose a cuisine:")
-    print("1. Any")
-    print("2. Italian")
-    print("3. Mexican")
-    print("4. Asian")
-    print("5. American")
-
-    choice = input("Enter a number: ")
+def get_cuisine(choice):
 
     if choice == "2":
         return "Italian"
@@ -38,6 +29,19 @@ def choose_cuisine():
         return "American"
 
     return ""
+
+
+def choose_cuisine():
+    print("Choose a cuisine:")
+    print("1. Any")
+    print("2. Italian")
+    print("3. Mexican")
+    print("4. Asian")
+    print("5. American")
+
+    choice = input("Enter a number: ")
+
+    return get_cuisine(choice)
 
 
 # lets the user pick a recipe
