@@ -14,6 +14,21 @@ def clean_input(ingredients):
     return clean_ingredients
 
 
+# checks for invalid or unsafe characters
+def valid_input(ingredients):
+    allowed_characters = (
+        "abcdefghijklmnopqrstuvwxyz"
+        "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+        "0123456789 ,-'%"
+    )
+
+    for character in ingredients:
+        if character not in allowed_characters:
+            return False
+
+    return True
+
+
 def get_cuisine(choice):
 
     if choice == "2":
@@ -94,6 +109,10 @@ def main():
         print("You did not enter any ingredients.")
         return
 
+    if not valid_input(ingredients):
+        print("Invalid or unsafe ingredient input.")
+        return
+
     clean_ingredients = clean_input(ingredients)
 
     cuisine = choose_cuisine()
@@ -109,6 +128,7 @@ def main():
 
     if len(matches) == 0:
         print("No matching recipes found.")
+        print("Try entering different ingredients.")
         return
 
     print("Here are all the recipes you can make!")
