@@ -86,7 +86,8 @@ def fetch_recipe_details(recipe_id):
         print("Spoonacular API key not found.")
         return None
 
-    url = "https://api.spoonacular.com/recipes/" + str(recipe_id) + "/information"
+    url = "https://api.spoonacular.com/recipes/" + str(recipe_id)
+    url = url + "/information"
 
     params = {
         "apiKey": api_key,
